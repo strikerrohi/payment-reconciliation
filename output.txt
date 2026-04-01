@@ -1,0 +1,6 @@
+=== RECONCILIATION REPORT ===
+
+Late Settlement: T1
+Rounding Issue: T3
+Duplicate in Bank: T4
+Invalid Refund: T5
